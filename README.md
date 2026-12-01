@@ -2,7 +2,7 @@
 
 Compare suppliers, see how changes in criteria weights affect rankings, and archive approved assessments as procurement review reports.
 
-**[Download for Windows](https://github.com/365onlyforwork-code/adapt-supplier-workbench/releases/download/v1.0.0/ADAPT-v1.0.0-Windows.zip)** · **[Download for macOS](https://github.com/365onlyforwork-code/adapt-supplier-workbench/releases/download/v1.0.0/ADAPT-v1.0.0-macOS.zip)** · [Release notes](https://github.com/365onlyforwork-code/adapt-supplier-workbench/releases/tag/v1.0.0)
+**[Download for Windows](https://github.com/BenthamStrategy/adapt-supplier-workbench/releases/download/v1.0.0/ADAPT-v1.0.0-Windows.zip)** · **[Download for macOS](https://github.com/BenthamStrategy/adapt-supplier-workbench/releases/download/v1.0.0/ADAPT-v1.0.0-macOS.zip)** · [Release notes](https://github.com/BenthamStrategy/adapt-supplier-workbench/releases/tag/v1.0.0)
 
 ## Quick start
 
@@ -56,4 +56,4 @@ node --test tests/*.test.mjs
 - [Changelog](CHANGELOG.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-Created by **Yanbing Min** · Beihan Strategy Consulting
+Created by **Yanbing Min** · Bentham Strategy Consulting
